@@ -1,8 +1,7 @@
 <div align="center">
 
-
   # Hi there, I'm Tanay Biswas Bandhan 👋
-  ### *Creative Software Engineer | Full-Stack Architect | UI/UX Enthusiast*
+  ### *Software Engineer | Full-Stack Architect | Local-First & Extension Developer*
 
   <p>
     <img src="https://img.shields.io/badge/DIU_ID-253--35--094-blue?style=for-the-badge&logo=google-classroom&logoColor=white" alt="DIU ID">
@@ -14,7 +13,7 @@
     <a href="https://tanay-dev.netlify.app/" target="_blank">
       <img src="https://img.shields.io/badge/🌐_Explore_Portfolio-Click_Here-brightgreen?style=for-the-badge" alt="Portfolio">
     </a>
-    <a href="mailto:tanaybiswas705@gmail.com">
+    <a href="mailto:tanaybiswe@gmail.com">
       <img src="https://img.shields.io/badge/📫_Get_In_Touch-Email_Me-blueviolet?style=for-the-badge" alt="Email">
     </a>
     <a href="https://github.com/tanaybiswas-exe" target="_blank">
@@ -27,15 +26,23 @@
 ---
 
 ## 💡 About Me
-- 🎓 **Education:** B.Sc. in Software Engineering at Daffodil International University (DIU). Deeply passionate about advanced algorithms, state architecture, and software design patterns.
-- 🚀 **Core Focus:** Architecting modern web applications, scalable cloud integrations, and exploring generative AI tools.
-- 🎯 **Mission:** Delivering ultra-fast, high-standard software solutions, maintaining open-source projects, and driving innovation in the developer ecosystem.
+- 🎓 **Education:** B.Sc. in Software Engineering at Daffodil International University (DIU).
+- 🚀 **Core Focus:** Full-stack web applications, **100% offline/local-first** tools, VS Code & Chrome extensions, and interactive UI/UX.
+- 🎯 **Mission:** Building fast, privacy-focused, and practical software solutions—from zero-touch browser tools to bilingual developer utilities.
 - 📍 **Location:** Dhaka, Bangladesh.
 
 ---
 
-## ⚡ Interactive Portfolio Highlights (`https://tanay-dev.netlify.app/`)
-My personal portfolio is crafted with advanced glassmorphism and modern web technologies, featuring:
+## 🚀 Featured Projects
+
+- **[FixLens Local](https://github.com/tanaybiswas-exe/FixLens-Local)** — A 100% offline, bilingual (English & Bangla) VS Code extension that explains terminal and code errors with dynamic variable extraction, quick fixes, custom JSON rules, a searchable cheat sheet, and an optional local Ollama fallback.
+- **[VoxClick AI](https://github.com/tanaybiswas-exe/VoxCick_Extension)** — A 100% local Chrome extension enabling zero-touch web browsing via eye-blink scrolling, Bengali & English voice commands, and hand-gesture controls (built for *DIU Dev Meetup 2026 Solo Hackathon Devthon*).
+- **Civicsphere-AI** — A full-stack web application built with **Python, FastAPI, and PostgreSQL**, hosted on Vercel, designed for AI-assisted civic tracking and management.
+
+---
+
+## ⚡ Interactive Portfolio Highlights ([tanay-dev.netlify.app](https://tanay-dev.netlify.app/))
+My personal portfolio is crafted with glassmorphism and modern web technologies, featuring:
 - 🌗 **Dynamic Themes:** Minimal Light & Cyber Cyan theme switcher.
 - 💻 **Interactive CLI Terminal:** A built-in terminal (`tanay@portfolio-cli:~$`) for exploring commands.
 - 🤖 **Gemini AI Assistant:** Integrated virtual assistant to answer queries about my stack and projects.
@@ -47,10 +54,10 @@ My personal portfolio is crafted with advanced glassmorphism and modern web tech
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Frontend & Design** | HTML5, CSS3, JavaScript, Glassmorphism UI, Responsive Interfaces |
-| **Architecture & Logic** | Full-Stack Systems, Software Design Patterns, State Architecture |
-| **Cloud & Tools** | Git, GitHub, Vercel, Cloud Integrations |
-| **AI & Emerging Tech** | Generative AI Tools Integration, Interactive CLI, AI Assistants |
+| **Languages** | Python, JavaScript, C, HTML5, CSS3, JSON |
+| **Backend & Database** | FastAPI, PostgreSQL |
+| **Frontend & UI** | HTML5 Canvas, Particle Animations, Glassmorphism UI, Responsive Design |
+| **Extensions & Tools** | VS Code Extensions, Chrome Extensions, Git, GitHub, Vercel, Netlify, Ollama (Local AI) |
 
 ---
 
@@ -68,10 +75,10 @@ My personal portfolio is crafted with advanced glassmorphism and modern web tech
 
 ## 📫 Let's Connect & Collaborate
 - **Portfolio Website:** [tanay-dev.netlify.app](https://tanay-dev.netlify.app/)
-- **Direct Email:** tanaybiswas705@gmail.com
+- **Direct Email:** tanaybswe@gmail.com
 - **GitHub Profile:** [@tanaybiswas-exe](https://github.com/tanaybiswas-exe)
 
 <div align="center">
   <br/>
-  <p>⚡ <em>"Building scalable intelligent applications and interfaces for the future."</em></p>
+  <p>⚡ <em>"Building fast, local-first, and intelligent software for the future."</em></p>
 </div>
